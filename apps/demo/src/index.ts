@@ -1,7 +1,7 @@
 import { RichTextViewer } from 'rtv';
 import { RichTextViewerState } from 'rtv';
 
-const parseRichTextViewerState = (input: string, viewer: RichTextViewer) => {
+const setRichTextViewerState = (input: string, viewer: RichTextViewer) => {
     const state : RichTextViewerState = {
         text: input
     };
@@ -15,4 +15,4 @@ const viewer = new RichTextViewer(container);
 
 const json_input = document.getElementById('json-input') as HTMLElement;
 
-json_input.addEventListener('input', (e) => parseRichTextViewerState((e as any).target.value, viewer));
+json_input.addEventListener('input', (e) => setRichTextViewerState((e as any).target.value, viewer));
