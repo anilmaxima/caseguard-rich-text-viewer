@@ -1,0 +1,20 @@
+{
+    "name": "caseguard-rtv-assignment",
+    "version": "1.0.0",
+    "private": true,
+    "workspaces": {
+        "packages": [
+            "packages/*",
+            "apps/*"
+        ]
+    },
+    "scripts": {
+        "dev": "npm run build:rtv && npm run dev:demo",
+        "build:rtv": "npm run build --workspace=rtv",
+        "dev:demo": "npm run dev --workspace=demo"
+    },
+    "main": "index.js",
+    "keywords": [],
+    "author": "",
+    "description": ""
+}

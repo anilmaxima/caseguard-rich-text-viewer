@@ -1,0 +1,16 @@
+{
+  "name": "demo",
+  "version": "1.0.0",
+  "description": "Demo app for the rtv package",
+  "scripts": {
+    "dev": "vite --force",
+    "build": "vite build"
+  },
+  "dependencies": {
+    "rtv": "*"
+  },
+  "devDependencies": {
+    "vite": "^5.0.0",
+    "typescript": "^5.0.0"
+  }
+}
