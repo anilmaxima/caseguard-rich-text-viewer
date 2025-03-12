@@ -1,14 +1,21 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Rich Text Viewer Demo</title>
-    <link rel="stylesheet" href="styles.css">
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Rich Text Viewer Demo</title>
+  <link rel="stylesheet" href="src/styles/styles.css">
 </head>
 <body>
-    <h1>Rich Text Viewer Demo</h1>
-    <div id="viewer"></div>
-    <script type="module" src="index.js"></script>
+  <h1>Rich Text Viewer Demo</h1>
+  <div class="split-container">
+    <div class="left-pane">
+      <textarea id="json-input"></textarea>
+    </div>
+    <div class="right-pane">
+      <div id="viewer"></div>
+    </div>
+  </div>
+  <script type="module" src="src/index.ts"></script>
 </body>
 </html>

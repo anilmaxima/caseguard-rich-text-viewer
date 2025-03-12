@@ -1,3 +1,5 @@
+import { RichTextViewerState } from "./rich-text-viewer-state";
+
 export class RichTextViewer {
     private container: HTMLElement;
   
@@ -5,7 +7,7 @@ export class RichTextViewer {
       this.container = container;
     }
   
-    testRender(): void {
-      this.container.innerHTML = "rich text viewer";
+    setState(state: RichTextViewerState): void {
+      this.container.innerHTML = state.text;
     }
   }
